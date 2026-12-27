@@ -4,3 +4,9 @@ dist
 *.pem
 *.tar.gz
 test-results
+*.key
+*.p12
+*.pfx
+*.log
+*.local.md
+/planner.conf
